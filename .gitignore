@@ -1,0 +1,7 @@
+# Large binary sources and backups (add individually if you want them tracked)
+*.blend
+*.blend1
+*.blend.bak
+*.mb
+*.exr
+.DS_Store
