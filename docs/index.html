@@ -21,10 +21,6 @@
       --poster-color: transparent;
       background: transparent;
     }
-    .poster {
-      position: absolute; inset: 0; display: grid; place-items: center;
-      font-size: 14px; color: #4c6876; letter-spacing: .08em; text-transform: uppercase;
-    }
     footer { padding: 0 24px 16px; font-size: 12px; color: #6a8492; }
   </style>
 </head>
@@ -46,13 +42,8 @@
     environment-image="neutral"
     exposure="1"
     camera-orbit="28deg 74deg auto"
-    min-camera-orbit="auto auto 0.15m"
-    max-camera-orbit="auto auto 1.2m"
     ar
     ar-modes="webxr scene-viewer quick-look">
-
-    <div class="poster" slot="poster">Loading 3D model&hellip;</div>
-    <div class="poster" slot="progress-bar"></div>
   </model-viewer>
 
   <footer>Drag to orbit &middot; scroll to zoom &middot; on mobile, tap the AR icon to place it in your room.</footer>
